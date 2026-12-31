@@ -4,7 +4,7 @@ This is a responsive, static website built with HTML, CSS and a small amount of 
 
 ## Business contact details
 
-The contact card and the site use the details from `brand images/WhatsApp Image 2026-12-31 at 11.58.35.jpeg`. Update the `BRAND` values at the top of `script.js` if any detail changes. Enquiry form submissions open a prepared email to the listed address; WhatsApp buttons open a prepared chat to the listed number.
+The supplied business contact details are configured in the `BRAND` values at the top of `script.js`. Update those values if any detail changes. Enquiry form submissions open a prepared email to the listed address; WhatsApp buttons open a prepared chat to the listed number.
 
 ## Add project photos
 
